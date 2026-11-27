@@ -1,0 +1,3415 @@
+Welcome to the StaticPHP Launcher!
+
+Setting source directory path to: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/src
+Setting output directory path to: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/public
+Setting Friendly URLs to: Disabled
+Setting MetaData Delimiter to: ---Loading StaticPHP...
+Running StaticPHP...
+
+StaticPHP Build ID 20261127113031393
+
+Emptying Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output
+Emptying Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Custom-Output-Paths
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Custom-Output-Paths/PASSED.Custom-Output-Path-Test-Alternate.html
+Done.
+Removing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Custom-Output-Paths
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/FAILED.Dummy-Test-Failure.html
+Emptying Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Friendly-URLs-Test
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Friendly-URLs-Test/PASSED.index.html
+Done.
+Removing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Friendly-URLs-Test
+Emptying Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Nested-Loop-Dir-1
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Nested-Loop-Dir-1/PASSED.Nested-Loop-Item-1.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Nested-Loop-Dir-1/PASSED.Nested-Loop-Item-2.html
+Done.
+Removing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Nested-Loop-Dir-1
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Base-Layout-Default-Placeholder-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Base-Layout-Non-Existent-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Base-Layout-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Build-ID-Placeholder-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.CSS-Functional-Blocks-Test.20261127112851502.css
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Command-Line-Positional-Arguments-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.HTML-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.If-Functional-Block-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-Filter-Key-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-Filter-Value-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-JSON-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-JSON-Test.json
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-MetaData-List-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-Sort-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Markdown-Link-Fragment-Prefix-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Markdown-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Markdown-with-Custom-Code-Block-Language-Class-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Markdown-with-Layout-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.MetaData-and-Placeholder-Test.20261127112851502.css
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.MetaData-and-Placeholder-Test.20261127112851502.js
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.MetaData-and-Placeholder-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Nested-If-Functional-Block-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Nested-Loop-Functional-Block-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.PHP-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Single-Redirection-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Snippet-Functional-Block-Test.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/UNKNOWN.Base-Layout-with-CSS-List-Test.html
+Emptying Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/_bulk_redirects
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/_bulk_redirects/PASSED.redirect_one.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/_bulk_redirects/PASSED.redirect_two.html
+Emptying Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/_bulk_redirects/doc.md
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/_bulk_redirects/doc.md/PASSED.index.html
+Done.
+Removing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/_bulk_redirects/doc.md
+Emptying Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/_bulk_redirects/one
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/_bulk_redirects/one/PASSED.index.html
+Done.
+Removing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/_bulk_redirects/one
+Done.
+Removing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/_bulk_redirects
+Emptying Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.hello-world.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.no-title.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.random.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.shopping-list.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.tutorial.html
+Done.
+Removing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop
+Emptying Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/loop
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/loop/PASSED.hello-world.html
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/loop/PASSED.shopping-list.html
+Done.
+Removing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/loop
+Emptying Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification-inplace.20261127112851502.css
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification-inplace.20261127112851502.js
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.20261127112851502.css
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.20261127112851502.js
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.20261127112851502.min.css
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.20261127112851502.min.js
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.html
+Done.
+Removing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests
+Deleting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/results.html
+Done.
+Processing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Base-Layout-Default-Placeholder-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: page_title
+with matching value: Hello, world!
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: layout
+with matching value: tests/input/_includes/layout-without-content-placeholder-defined.html
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Base Layout Default Placeholder Test
+
+End of MetaData.
+
+Processing layout file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/_includes/layout-without-content-placeholder-defined.html
+Replacing content placeholder with page content...
+Processing MetaData PlaceHolders...
+Replacing page_title with Hello, world!
+Replacing page_title with Hello, world!
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Base-Layout-Default-Placeholder-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Base-Layout-Default-Placeholder-Test.html
+✓ Wrote 478 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Base-Layout-Default-Placeholder-Test.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Base-Layout-Non-Existent-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: layout
+with matching value: tests/input/_includes/non-existent-layout.html
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Base Layout Non-Existent Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Base-Layout-Non-Existent-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Base-Layout-Non-Existent-Test.html
+✓ Wrote 101 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Base-Layout-Non-Existent-Test.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Base-Layout-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: page_title
+with matching value: Hello, world!
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: layout
+with matching value: tests/input/_includes/layout.html
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Base Layout Test
+
+End of MetaData.
+
+Processing layout file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/_includes/layout.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: content_placeholder
+with matching value: {{ content }}
+
+End of MetaData.
+
+Replacing content placeholder with page content...
+Processing MetaData PlaceHolders...
+Replacing page_title with Hello, world!
+Replacing page_title with Hello, world!
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Base-Layout-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Base-Layout-Test.html
+✓ Wrote 458 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Base-Layout-Test.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Base-Layout-with-CSS-List-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: layout
+with matching value: tests/input/_includes/layout-with-css-list.html
+
+End of MetaData.
+
+Processing layout file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/_includes/layout-with-css-list.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: content_placeholder
+with matching value: {{ content_placeholder }}
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Adding item value: /MetaData-and-Placeholder-Test.--- StaticPHP.BuildID ---.css
+to MetaData List Key: stylesheets
+End of MetaData.
+
+Replacing content placeholder with page content...
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+Processing Loop Functional Block...
+Processing Loop MetaData PlaceHolders...
+Replacing item with /MetaData-and-Placeholder-Test.--- StaticPHP.BuildID ---.css
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Functional Block Processed.
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Base-Layout-with-CSS-List-Test.html
+ERROR: Expected file missing: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/expected/Base-Layout-with-CSS-List-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/UNKNOWN.Base-Layout-with-CSS-List-Test.html
+✓ Wrote 436 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/UNKNOWN.Base-Layout-with-CSS-List-Test.html.
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Build-ID-Placeholder-Test.html
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+Replacing BuildID with 20261127113031393
+Replacing BuildID with 20261127113031393
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Build-ID-Placeholder-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Build-ID-Placeholder-Test.html
+✓ Wrote 352 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Build-ID-Placeholder-Test.html.
+TEST PASSED!
+Processing CSS File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/CSS-Functional-Blocks-Test.css
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Adding item value: red
+to MetaData List Key: colors
+Adding item value: orange
+to MetaData List Key: colors
+Adding item value: yellow
+to MetaData List Key: colors
+Adding item value: blue
+to MetaData List Key: colors
+Adding item value: green
+to MetaData List Key: colors
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+Processing Loop Functional Block...
+Processing Loop MetaData PlaceHolders...
+Replacing item with red
+Replacing item with red
+Replacing item with red
+Replacing item with red
+...Done Processing Loop MetaData Placeholders.
+
+Processing Loop MetaData PlaceHolders...
+Replacing item with orange
+Replacing item with orange
+Replacing item with orange
+Replacing item with orange
+...Done Processing Loop MetaData Placeholders.
+
+Processing Loop MetaData PlaceHolders...
+Replacing item with yellow
+Replacing item with yellow
+Replacing item with yellow
+Replacing item with yellow
+...Done Processing Loop MetaData Placeholders.
+
+Processing Loop MetaData PlaceHolders...
+Replacing item with blue
+Replacing item with blue
+Replacing item with blue
+Replacing item with blue
+...Done Processing Loop MetaData Placeholders.
+
+Processing Loop MetaData PlaceHolders...
+Replacing item with green
+Replacing item with green
+Replacing item with green
+Replacing item with green
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Functional Block Processed.
+...Functional Blocks Processed.
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/CSS-Functional-Blocks-Test.20261127113031393.css
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.CSS-Functional-Blocks-Test.20261127113031393.css
+✓ Wrote 438 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.CSS-Functional-Blocks-Test.20261127113031393.css.
+TEST PASSED!
+Processing PHP File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Command-Line-Positional-Arguments-Test.php
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: friendly_urls
+with matching value: false
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Command Line Positional Arguments Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Command-Line-Positional-Arguments-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Command-Line-Positional-Arguments-Test.html
+✓ Wrote 7213 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Command-Line-Positional-Arguments-Test.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Custom-Output-Path-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: custom_output_path
+with matching value: tests/output/Custom-Output-Paths/Custom-Output-Path-Test-Alternate.html
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Custom Output Path Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Custom-Output-Paths/Custom-Output-Path-Test-Alternate.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Custom-Output-Paths/PASSED.Custom-Output-Path-Test-Alternate.html
+✓ Wrote 46 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Custom-Output-Paths/PASSED.Custom-Output-Path-Test-Alternate.html.
+TEST PASSED!
+Ignoring Directory Item: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Custom-Redirection-Template-Test.html
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Dummy-Test-Failure.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Dummy Test Failure
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Dummy-Test-Failure.html
+Running test...
+TEST FAILED: Check output file!
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/FAILED.Dummy-Test-Failure.html
+✓ Wrote 26 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/FAILED.Dummy-Test-Failure.html.
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Friendly-URLs-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: friendly_urls
+with matching value: true
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Friendly URLs Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Friendly-URLs-Test/index.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Friendly-URLs-Test/PASSED.index.html
+✓ Wrote 44 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Friendly-URLs-Test/PASSED.index.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/HTML-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: HTML Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/HTML-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.HTML-Test.html
+✓ Wrote 31 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.HTML-Test.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/If-Functional-Block-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: page-title
+with matching value: Welcome
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: current_page
+with matching value: home
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: show_greeting
+with matching value: true
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: If Functional Block Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing page-title with Welcome
+Replacing page-title with Welcome
+Replacing current_page with home
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+Processing If Functional Block...
+...If Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/If-Functional-Block-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.If-Functional-Block-Test.html
+✓ Wrote 329 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.If-Functional-Block-Test.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Loop-Functional-Block-Filter-Key-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop Functional Block Filter Key Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+Processing Loop Functional Block...
+Processing Loop Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/filtered-loop
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Hello, world!
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is a hello world file.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: Hello World
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing title with Hello, world!
+Replacing description with This is a hello world file.
+Replacing uri with /filtered-loop/hello-world.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This file has no title.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: No Title
+
+End of MetaData.
+
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Random
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is just random.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: category
+with matching value: random
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: Random
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing title with Random
+Replacing description with This is just random.
+Replacing uri with /filtered-loop/random.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Shopping List
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: NOTE TO SELF: What to get when grocery shopping.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: Shopping List
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing title with Shopping List
+Replacing description with NOTE TO SELF: What to get when grocery shopping.
+Replacing uri with /filtered-loop/shopping-list.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Tutorial
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is a tutorial.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: category
+with matching value: tutorial
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: Tutorial
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing title with Tutorial
+Replacing description with This is a tutorial.
+Replacing uri with /filtered-loop/tutorial.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+...Loop Functional Block Processed.
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Loop-Functional-Block-Filter-Key-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-Filter-Key-Test.html
+✓ Wrote 496 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-Filter-Key-Test.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Loop-Functional-Block-Filter-Value-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop Functional Block Filter Value Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+Processing Loop Functional Block...
+Processing Loop Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/filtered-loop
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Hello, world!
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is a hello world file.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: Hello World
+
+End of MetaData.
+
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This file has no title.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: No Title
+
+End of MetaData.
+
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Random
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is just random.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: category
+with matching value: random
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: Random
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing title with Random
+Replacing description with This is just random.
+Replacing uri with /filtered-loop/random.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Shopping List
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: NOTE TO SELF: What to get when grocery shopping.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: Shopping List
+
+End of MetaData.
+
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Tutorial
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is a tutorial.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: category
+with matching value: tutorial
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: Tutorial
+
+End of MetaData.
+
+...Loop Functional Block Processed.
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Loop-Functional-Block-Filter-Value-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-Filter-Value-Test.html
+✓ Wrote 108 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-Filter-Value-Test.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Loop-Functional-Block-JSON-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop Functional Block JSON Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+Processing Loop Functional Block...
+Processing Loop Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/loop
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Hello, world!
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is a hello world file.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop: Hello World
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing title with Hello, world!
+Replacing description with This is a hello world file.
+Replacing uri with /loop/hello-world.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Shopping List
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: NOTE TO SELF: What to get when grocery shopping.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop: Shopping List
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing title with Shopping List
+Replacing description with NOTE TO SELF: What to get when grocery shopping.
+Replacing uri with /loop/shopping-list.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Loop-Functional-Block-JSON-Test.json
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-JSON-Test.json
+✓ Wrote 835 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-JSON-Test.json.
+TEST PASSED!
+...Loop Functional Block Processed.
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Loop-Functional-Block-JSON-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-JSON-Test.html
+✓ Wrote 259 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-JSON-Test.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Loop-Functional-Block-MetaData-List-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Adding item value: Bread
+to MetaData List Key: shopping_list
+Adding item value: Butter
+to MetaData List Key: shopping_list
+Adding item value: Milk
+to MetaData List Key: shopping_list
+Adding item value: Coffee
+to MetaData List Key: shopping_list
+Adding item value: Biscuites
+to MetaData List Key: shopping_list
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: cost
+with matching value: £10
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: not_a_list
+with matching value: One Item
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Adding item value: Added an awesome feature.
+to MetaData List Key: change_log
+Adding item value: Removed an unwanted feature.
+to MetaData List Key: change_log
+Adding item value: Fixed a buggy feature.
+to MetaData List Key: change_log
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Adding item value: Home :: /home :: Takes you to the home page.
+to MetaData List Key: nav_menu
+Adding item value: About :: /about :: All about the site.
+to MetaData List Key: nav_menu
+Adding item value: Contact :: /contact :: Details on how to get in touch.
+to MetaData List Key: nav_menu
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing shopping_list with Bread
+Replacing cost with £10
+Replacing change_log with Added an awesome feature.
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+Processing Loop Functional Block...
+Processing Loop MetaData PlaceHolders...
+Replacing item with Bread
+...Done Processing Loop MetaData Placeholders.
+
+Processing Loop MetaData PlaceHolders...
+Replacing item with Butter
+...Done Processing Loop MetaData Placeholders.
+
+Processing Loop MetaData PlaceHolders...
+Replacing item with Milk
+...Done Processing Loop MetaData Placeholders.
+
+Processing Loop MetaData PlaceHolders...
+Replacing item with Coffee
+...Done Processing Loop MetaData Placeholders.
+
+Processing Loop MetaData PlaceHolders...
+Replacing item with Biscuites
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Functional Block Processed.
+Processing Loop Functional Block...
+Processing Loop MetaData PlaceHolders...
+Replacing item with One Item
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Functional Block Processed.
+Processing Loop Functional Block...
+Processing Loop MetaData PlaceHolders...
+Replacing delimiter with +
+Replacing item with Added an awesome feature.
+...Done Processing Loop MetaData Placeholders.
+
+Processing Loop MetaData PlaceHolders...
+Replacing delimiter with -
+Replacing item with Removed an unwanted feature.
+...Done Processing Loop MetaData Placeholders.
+
+Processing Loop MetaData PlaceHolders...
+Replacing delimiter with *
+Replacing item with Fixed a buggy feature.
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Functional Block Processed.
+Processing Loop Functional Block...
+Processing Loop MetaData PlaceHolders...
+Replacing item.2 with /home
+Replacing item.3 with Takes you to the home page.
+Replacing item.1 with Home
+...Done Processing Loop MetaData Placeholders.
+
+Processing Loop MetaData PlaceHolders...
+Replacing item.2 with /about
+Replacing item.3 with All about the site.
+Replacing item.1 with About
+...Done Processing Loop MetaData Placeholders.
+
+Processing Loop MetaData PlaceHolders...
+Replacing item.2 with /contact
+Replacing item.3 with Details on how to get in touch.
+Replacing item.1 with Contact
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Loop-Functional-Block-MetaData-List-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-MetaData-List-Test.html
+✓ Wrote 795 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-MetaData-List-Test.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Loop-Functional-Block-Sort-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop Functional Block Sort Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+Processing Loop Functional Block...
+Processing Loop Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/loop
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Hello, world!
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is a hello world file.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop: Hello World
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing title with Hello, world!
+Replacing description with This is a hello world file.
+Replacing uri with /loop/hello-world.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Shopping List
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: NOTE TO SELF: What to get when grocery shopping.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop: Shopping List
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing title with Shopping List
+Replacing description with NOTE TO SELF: What to get when grocery shopping.
+Replacing uri with /loop/shopping-list.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+...Loop Functional Block Processed.
+Processing Loop Functional Block...
+Processing Loop Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/loop
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Shopping List
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: NOTE TO SELF: What to get when grocery shopping.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop: Shopping List
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing title with Shopping List
+Replacing description with NOTE TO SELF: What to get when grocery shopping.
+Replacing uri with /loop/shopping-list.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Hello, world!
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is a hello world file.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop: Hello World
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing title with Hello, world!
+Replacing description with This is a hello world file.
+Replacing uri with /loop/hello-world.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+...Loop Functional Block Processed.
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Loop-Functional-Block-Sort-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-Sort-Test.html
+✓ Wrote 519 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-Sort-Test.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Loop-Functional-Block-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop Functional Block Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+Processing Loop Functional Block...
+Processing Loop Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/loop
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Hello, world!
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is a hello world file.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop: Hello World
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing title with Hello, world!
+Replacing description with This is a hello world file.
+Replacing uri with /loop/hello-world.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Shopping List
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: NOTE TO SELF: What to get when grocery shopping.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop: Shopping List
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing title with Shopping List
+Replacing description with NOTE TO SELF: What to get when grocery shopping.
+Replacing uri with /loop/shopping-list.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+...Loop Functional Block Processed.
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Loop-Functional-Block-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-Test.html
+✓ Wrote 259 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Loop-Functional-Block-Test.html.
+TEST PASSED!
+Processing Markdown File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Markdown-Link-Fragment-Prefix-Test.md
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Markdown Link Fragment Prefix Test
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: link_fragment_prefix
+with matching value: /Markdown-Link-Fragment-Prefix-Test.html
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Markdown-Link-Fragment-Prefix-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Markdown-Link-Fragment-Prefix-Test.html
+✓ Wrote 218 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Markdown-Link-Fragment-Prefix-Test.html.
+TEST PASSED!
+Processing Markdown File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Markdown-Test.md
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Markdown Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Markdown-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Markdown-Test.html
+✓ Wrote 1991 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Markdown-Test.html.
+TEST PASSED!
+Processing Markdown File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Markdown-with-Custom-Code-Block-Language-Class-Test.md
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Markdown Test with Custom Code Block Language Class Test
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: codeblock_language_placeholder
+with matching value: {{ language_placeholder }}
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: codeblock_language_class
+with matching value: language-{{ language_placeholder }}
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Markdown-with-Custom-Code-Block-Language-Class-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Markdown-with-Custom-Code-Block-Language-Class-Test.html
+✓ Wrote 106 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Markdown-with-Custom-Code-Block-Language-Class-Test.html.
+TEST PASSED!
+Processing Markdown File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Markdown-with-Layout-Test.md
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Markdown with Layout Test
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: page_title
+with matching value: Markdown with Layout Test
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: layout
+with matching value: tests/input/_includes/layout.html
+
+End of MetaData.
+
+Processing layout file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/_includes/layout.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: content_placeholder
+with matching value: {{ content }}
+
+End of MetaData.
+
+Replacing content placeholder with page content...
+Processing MetaData PlaceHolders...
+Replacing page_title with Markdown with Layout Test
+Replacing page_title with Markdown with Layout Test
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Markdown-with-Layout-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Markdown-with-Layout-Test.html
+✓ Wrote 2397 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Markdown-with-Layout-Test.html.
+TEST PASSED!
+Processing CSS File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/MetaData-and-Placeholder-Test.css
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: primary_color
+with matching value: #ff0000
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: secondary_color
+with matching value: #ffff00
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: MetaData and Placeholder Test CSS
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing primary_color with #ff0000
+Replacing secondary_color with #ffff00
+Replacing secondary_color with #ffff00
+Replacing primary_color with #ff0000
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/MetaData-and-Placeholder-Test.20261127113031393.css
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.MetaData-and-Placeholder-Test.20261127113031393.css
+✓ Wrote 134 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.MetaData-and-Placeholder-Test.20261127113031393.css.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/MetaData-and-Placeholder-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: helloworld
+with matching value: Hello, world!
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: MetaData and Placeholder Test HTML
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing helloworld with Hello, world!
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/MetaData-and-Placeholder-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.MetaData-and-Placeholder-Test.html
+✓ Wrote 20 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.MetaData-and-Placeholder-Test.html.
+TEST PASSED!
+Processing JavaScript File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/MetaData-and-Placeholder-Test.js
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: element_id
+with matching value: metadata
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: text
+with matching value: Hello, world!
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: MetaData and Placeholder Test JS
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing element_id with metadata
+Replacing text with Hello, world!
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/MetaData-and-Placeholder-Test.20261127113031393.js
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.MetaData-and-Placeholder-Test.20261127113031393.js
+✓ Wrote 94 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.MetaData-and-Placeholder-Test.20261127113031393.js.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Nested-If-Functional-Block-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: section
+with matching value: docs
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: current_nav_item
+with matching value: getting-started
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Nested If Functional Block Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+Processing If Functional Block...
+...If Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+Processing If Functional Block...
+...If Functional Block Processed.
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Nested-If-Functional-Block-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Nested-If-Functional-Block-Test.html
+✓ Wrote 348 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Nested-If-Functional-Block-Test.html.
+TEST PASSED!
+Processing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Nested-Loop-Dir-1
+Created New Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Nested-Loop-Dir-1
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Nested-Loop-Dir-1/Nested-Loop-Item-1.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Nested Loop Item 1
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Nested-Loop-Dir-1/Nested-Loop-Item-1.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Nested-Loop-Dir-1/PASSED.Nested-Loop-Item-1.html
+✓ Wrote 25 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Nested-Loop-Dir-1/PASSED.Nested-Loop-Item-1.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Nested-Loop-Dir-1/Nested-Loop-Item-2.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Nested Loop Item 2
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Nested-Loop-Dir-1/Nested-Loop-Item-2.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Nested-Loop-Dir-1/PASSED.Nested-Loop-Item-2.html
+✓ Wrote 25 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Nested-Loop-Dir-1/PASSED.Nested-Loop-Item-2.html.
+TEST PASSED!
+Done.
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Nested-Loop-Functional-Block-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Nested Loop Functional Block Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+Processing Loop Functional Block...
+Processing Loop Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/loop
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Hello, world!
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is a hello world file.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop: Hello World
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing uri with /loop/hello-world.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Shopping List
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: NOTE TO SELF: What to get when grocery shopping.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop: Shopping List
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing uri with /loop/shopping-list.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+...Loop Functional Block Processed.
+Processing Loop Functional Block...
+Processing Loop Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Nested-Loop-Dir-1
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Nested Loop Item 1
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing uri with /Nested-Loop-Dir-1/Nested-Loop-Item-1.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Nested Loop Item 2
+
+End of MetaData.
+
+Processing Loop MetaData PlaceHolders...
+Replacing uri with /Nested-Loop-Dir-1/Nested-Loop-Item-2.html
+...Done Processing Loop MetaData Placeholders.
+
+...Loop Directory Processed.
+...Loop Functional Block Processed.
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Nested-Loop-Functional-Block-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Nested-Loop-Functional-Block-Test.html
+✓ Wrote 378 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Nested-Loop-Functional-Block-Test.html.
+TEST PASSED!
+Processing PHP File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/PHP-Test.php
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: PHP Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PHP-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.PHP-Test.html
+✓ Wrote 23 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.PHP-Test.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Single-Redirection-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: redirect
+with matching value: https://example.tld/new
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Single Redirection Test
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Custom Redirection Template Test for /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Single-Redirection-Test.html to https://example.tld/new
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: duration_in_seconds
+with matching value: 10
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing duration_in_seconds with 10
+Replacing title with Custom Redirection Template Test for /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Single-Redirection-Test.html to https://example.tld/new
+Replacing title with Custom Redirection Template Test for /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Single-Redirection-Test.html to https://example.tld/new
+Replacing duration_in_seconds with 10
+...Done Processing MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Single-Redirection-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Single-Redirection-Test.html
+✓ Wrote 882 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Single-Redirection-Test.html.
+TEST PASSED!
+Redirect generated for /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Single-Redirection-Test.html to https://example.tld/new
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/Snippet-Functional-Block-Test.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: hello
+with matching value: world
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: layout
+with matching value: tests/input/_includes/snippet-layout.html
+
+End of MetaData.
+
+Processing layout file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/_includes/snippet-layout.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: content_placeholder
+with matching value: {{ content_placeholder }}
+
+End of MetaData.
+
+Replacing content placeholder with page content...
+Processing MetaData PlaceHolders...
+Replacing hello with world
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+Replacing hello with 
+        <p>Hello, world!</p>
+        
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/Snippet-Functional-Block-Test.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Snippet-Functional-Block-Test.html
+✓ Wrote 326 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/PASSED.Snippet-Functional-Block-Test.html.
+TEST PASSED!
+Processing redirection list...
+
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Custom Redirection Template Test for /_bulk_redirects/redirect_one.html to https://destination.tld/one.html
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: duration_in_seconds
+with matching value: 10
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing duration_in_seconds with 10
+Replacing title with Custom Redirection Template Test for /_bulk_redirects/redirect_one.html to https://destination.tld/one.html
+Replacing title with Custom Redirection Template Test for /_bulk_redirects/redirect_one.html to https://destination.tld/one.html
+Replacing duration_in_seconds with 10
+...Done Processing MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output//_bulk_redirects/redirect_one.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output//_bulk_redirects/PASSED.redirect_one.html
+✓ Wrote 700 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output//_bulk_redirects/PASSED.redirect_one.html.
+TEST PASSED!
+Redirect generated for /_bulk_redirects/redirect_one.html to https://destination.tld/one.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Custom Redirection Template Test for /_bulk_redirects/redirect_two.html to https://destination.tld/two.html
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: duration_in_seconds
+with matching value: 10
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing duration_in_seconds with 10
+Replacing title with Custom Redirection Template Test for /_bulk_redirects/redirect_two.html to https://destination.tld/two.html
+Replacing title with Custom Redirection Template Test for /_bulk_redirects/redirect_two.html to https://destination.tld/two.html
+Replacing duration_in_seconds with 10
+...Done Processing MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output//_bulk_redirects/redirect_two.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output//_bulk_redirects/PASSED.redirect_two.html
+✓ Wrote 700 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output//_bulk_redirects/PASSED.redirect_two.html.
+TEST PASSED!
+Redirect generated for /_bulk_redirects/redirect_two.html to https://destination.tld/two.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Custom Redirection Template Test for /_bulk_redirects/one to /_bulk_redirects/two
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: duration_in_seconds
+with matching value: 10
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing duration_in_seconds with 10
+Replacing title with Custom Redirection Template Test for /_bulk_redirects/one to /_bulk_redirects/two
+Replacing title with Custom Redirection Template Test for /_bulk_redirects/one to /_bulk_redirects/two
+Replacing duration_in_seconds with 10
+...Done Processing MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output//_bulk_redirects/one/index.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output//_bulk_redirects/one/PASSED.index.html
+✓ Wrote 624 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output//_bulk_redirects/one/PASSED.index.html.
+TEST PASSED!
+Redirect generated for /_bulk_redirects/one to /_bulk_redirects/two
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Custom Redirection Template Test for /_bulk_redirects/doc.md to /_bulk_redirects/doc
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: duration_in_seconds
+with matching value: 10
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing duration_in_seconds with 10
+Replacing title with Custom Redirection Template Test for /_bulk_redirects/doc.md to /_bulk_redirects/doc
+Replacing title with Custom Redirection Template Test for /_bulk_redirects/doc.md to /_bulk_redirects/doc
+Replacing duration_in_seconds with 10
+...Done Processing MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output//_bulk_redirects/doc.md/index.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output//_bulk_redirects/doc.md/PASSED.index.html
+✓ Wrote 630 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output//_bulk_redirects/doc.md/PASSED.index.html.
+TEST PASSED!
+Redirect generated for /_bulk_redirects/doc.md to /_bulk_redirects/doc
+
+Redirection list processed!
+
+Ignoring Directory Item: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/_includes
+Processing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/filtered-loop
+Created New Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/filtered-loop/hello-world.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Hello, world!
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is a hello world file.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: Hello World
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing title with Hello, world!
+Replacing description with This is a hello world file.
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/hello-world.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.hello-world.html
+✓ Wrote 55 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.hello-world.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/filtered-loop/no-title.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This file has no title.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: No Title
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing description with This file has no title.
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/no-title.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.no-title.html
+✓ Wrote 30 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.no-title.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/filtered-loop/random.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Random
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is just random.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: category
+with matching value: random
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: Random
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing title with Random
+Replacing description with This is just random.
+Replacing category with random
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/random.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.random.html
+✓ Wrote 65 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.random.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/filtered-loop/shopping-list.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Shopping List
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: NOTE TO SELF: What to get when grocery shopping.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: Shopping List
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/shopping-list.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.shopping-list.html
+✓ Wrote 86 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.shopping-list.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/filtered-loop/tutorial.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Tutorial
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is a tutorial.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: category
+with matching value: tutorial
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Filtered Loop: Tutorial
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing title with Tutorial
+Replacing description with This is a tutorial.
+Replacing category with tutorial
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/tutorial.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.tutorial.html
+✓ Wrote 68 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/filtered-loop/PASSED.tutorial.html.
+TEST PASSED!
+Done.
+Processing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/loop
+Created New Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/loop
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/loop/hello-world.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Hello, world!
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: This is a hello world file.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop: Hello World
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+Replacing title with Hello, world!
+Replacing description with This is a hello world file.
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/loop/hello-world.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/loop/PASSED.hello-world.html
+✓ Wrote 55 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/loop/PASSED.hello-world.html.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/loop/shopping-list.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: title
+with matching value: Shopping List
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: description
+with matching value: NOTE TO SELF: What to get when grocery shopping.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Loop: Shopping List
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/loop/shopping-list.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/loop/PASSED.shopping-list.html
+✓ Wrote 86 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/loop/PASSED.shopping-list.html.
+TEST PASSED!
+Done.
+Processing Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/minification-tests
+Created New Directory: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests
+Processing CSS File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/minification-tests/minification-inplace.css
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: minify
+with matching value: true
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: minify_inplace
+with matching value: true
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Minification In-Place CSS
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Minifying CSS...
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/minification-inplace.20261127113031393.css
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification-inplace.20261127113031393.css
+✓ Wrote 53 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification-inplace.20261127113031393.css.
+TEST PASSED!
+Processing JavaScript File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/minification-tests/minification-inplace.js
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: minify
+with matching value: true
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: minify_inplace
+with matching value: true
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Minification In-Place JS
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/minification-inplace.20261127113031393.js
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification-inplace.20261127113031393.js
+✓ Wrote 63 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification-inplace.20261127113031393.js.
+TEST PASSED!
+Processing CSS File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/minification-tests/minification.css
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: minify
+with matching value: true
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: minify_inplace
+with matching value: false
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Minification CSS
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Minifying CSS...
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/minification.20261127113031393.min.css
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.20261127113031393.min.css
+✓ Wrote 53 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.20261127113031393.min.css.
+TEST PASSED!
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/minification.20261127113031393.css
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.20261127113031393.css
+✓ Wrote 206 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.20261127113031393.css.
+TEST PASSED!
+Processing HTML File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/minification-tests/minification.html
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: minify
+with matching value: true
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Minification HTML
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Processing Functional Blocks...
+...Functional Blocks Processed.
+Processing Snippet MetaData PlaceHolders...
+...Done Processing Snippet MetaData Placeholders.
+
+Minifying HTML...
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/minification.html
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.html
+✓ Wrote 291 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.html.
+TEST PASSED!
+Processing JavaScript File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/input/minification-tests/minification.js
+Processing MetaData...
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: minify
+with matching value: true
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: minify_inplace
+with matching value: false
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Setting MetaData Key: name
+with matching value: Minification JS
+
+End of MetaData.
+
+Processing MetaData PlaceHolders...
+...Done Processing MetaData Placeholders.
+
+Processing StaticPHP MetaData PlaceHolders...
+...Done Processing StaticPHP MetaData Placeholders.
+
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/minification.20261127113031393.min.js
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.20261127113031393.min.js
+✓ Wrote 63 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.20261127113031393.min.js.
+TEST PASSED!
+Preparing for test...
+Path to Output file: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/minification.20261127113031393.js
+Running test...
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.20261127113031393.js
+✓ Wrote 218 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/minification-tests/PASSED.minification.20261127113031393.js.
+TEST PASSED!
+Done.
+Done.
+Processing MetaData PlaceHolders...
+Replacing failed_results_count with 1
+Replacing unknown_results_count with 1
+Replacing successful_results_count with 49
+...Done Processing MetaData Placeholders.
+
+Processing Functional Blocks...
+Processing Loop Functional Block...
+Processing Test MetaData PlaceHolders...
+Replacing name with Dummy Test Failure
+Replacing uri with FAILED.Dummy-Test-Failure.html
+...Done Processing Test MetaData Placeholders.
+
+...Loop Functional Block Processed.
+Processing Loop Functional Block...
+Processing Test MetaData PlaceHolders...
+Replacing uri with UNKNOWN.Base-Layout-with-CSS-List-Test.html
+...Done Processing Test MetaData Placeholders.
+
+...Loop Functional Block Processed.
+Processing Loop Functional Block...
+Processing Test MetaData PlaceHolders...
+Replacing name with Base Layout Default Placeholder Test
+Replacing uri with PASSED.Base-Layout-Default-Placeholder-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Base Layout Non-Existent Test
+Replacing uri with PASSED.Base-Layout-Non-Existent-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Base Layout Test
+Replacing uri with PASSED.Base-Layout-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing uri with PASSED.Build-ID-Placeholder-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing uri with PASSED.CSS-Functional-Blocks-Test.20261127113031393.css
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Command Line Positional Arguments Test
+Replacing uri with PASSED.Command-Line-Positional-Arguments-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Custom Output Path Test
+Replacing uri with Custom-Output-Paths/PASSED.Custom-Output-Path-Test-Alternate.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Friendly URLs Test
+Replacing uri with Friendly-URLs-Test/PASSED.index.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with HTML Test
+Replacing uri with PASSED.HTML-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with If Functional Block Test
+Replacing uri with PASSED.If-Functional-Block-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Loop Functional Block Filter Key Test
+Replacing uri with PASSED.Loop-Functional-Block-Filter-Key-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Loop Functional Block Filter Value Test
+Replacing uri with PASSED.Loop-Functional-Block-Filter-Value-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing uri with PASSED.Loop-Functional-Block-JSON-Test.json
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Loop Functional Block JSON Test
+Replacing uri with PASSED.Loop-Functional-Block-JSON-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing uri with PASSED.Loop-Functional-Block-MetaData-List-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Loop Functional Block Sort Test
+Replacing uri with PASSED.Loop-Functional-Block-Sort-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Loop Functional Block Test
+Replacing uri with PASSED.Loop-Functional-Block-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Markdown Link Fragment Prefix Test
+Replacing uri with PASSED.Markdown-Link-Fragment-Prefix-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Markdown Test
+Replacing uri with PASSED.Markdown-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Markdown Test with Custom Code Block Language Class Test
+Replacing uri with PASSED.Markdown-with-Custom-Code-Block-Language-Class-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Markdown with Layout Test
+Replacing uri with PASSED.Markdown-with-Layout-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with MetaData and Placeholder Test CSS
+Replacing uri with PASSED.MetaData-and-Placeholder-Test.20261127113031393.css
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with MetaData and Placeholder Test HTML
+Replacing uri with PASSED.MetaData-and-Placeholder-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with MetaData and Placeholder Test JS
+Replacing uri with PASSED.MetaData-and-Placeholder-Test.20261127113031393.js
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Nested If Functional Block Test
+Replacing uri with PASSED.Nested-If-Functional-Block-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Nested Loop Item 1
+Replacing uri with Nested-Loop-Dir-1/PASSED.Nested-Loop-Item-1.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Nested Loop Item 2
+Replacing uri with Nested-Loop-Dir-1/PASSED.Nested-Loop-Item-2.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Nested Loop Functional Block Test
+Replacing uri with PASSED.Nested-Loop-Functional-Block-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with PHP Test
+Replacing uri with PASSED.PHP-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing uri with PASSED.Single-Redirection-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing uri with PASSED.Snippet-Functional-Block-Test.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing uri with /_bulk_redirects/PASSED.redirect_one.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing uri with /_bulk_redirects/PASSED.redirect_two.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing uri with /_bulk_redirects/one/PASSED.index.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing uri with /_bulk_redirects/doc.md/PASSED.index.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Filtered Loop: Hello World
+Replacing uri with filtered-loop/PASSED.hello-world.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Filtered Loop: No Title
+Replacing uri with filtered-loop/PASSED.no-title.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Filtered Loop: Random
+Replacing uri with filtered-loop/PASSED.random.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Filtered Loop: Shopping List
+Replacing uri with filtered-loop/PASSED.shopping-list.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Filtered Loop: Tutorial
+Replacing uri with filtered-loop/PASSED.tutorial.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Loop: Hello World
+Replacing uri with loop/PASSED.hello-world.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Loop: Shopping List
+Replacing uri with loop/PASSED.shopping-list.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Minification In-Place CSS
+Replacing uri with minification-tests/PASSED.minification-inplace.20261127113031393.css
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Minification In-Place JS
+Replacing uri with minification-tests/PASSED.minification-inplace.20261127113031393.js
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Minification CSS
+Replacing uri with minification-tests/PASSED.minification.20261127113031393.min.css
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Minification CSS
+Replacing uri with minification-tests/PASSED.minification.20261127113031393.css
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Minification HTML
+Replacing uri with minification-tests/PASSED.minification.html
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Minification JS
+Replacing uri with minification-tests/PASSED.minification.20261127113031393.min.js
+...Done Processing Test MetaData Placeholders.
+
+Processing Test MetaData PlaceHolders...
+Replacing name with Minification JS
+Replacing uri with minification-tests/PASSED.minification.20261127113031393.js
+...Done Processing Test MetaData Placeholders.
+
+...Loop Functional Block Processed.
+...Functional Blocks Processed.
+Outputting File: /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/results.html
+✓ Wrote 7894 bytes → /data/Organised File Structure/Projects/Software and Website Development/Web Projects/StaticPHP-Tests/tests/output/results.html.
+Test results: 49 successful, 1 failed, 1 unknown.
+

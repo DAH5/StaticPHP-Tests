@@ -1,0 +1,22 @@
+---
+content_placeholder: {{ content_placeholder }}
+stylesheets:
+- /MetaData-and-Placeholder-Test.--- StaticPHP.BuildID ---.css
+---
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <title>Layout with CSS List Test</title>
+
+        --- loop( metadata = "stylesheets" ) ---
+        <link rel="stylesheet" type="text/css" href="--- loop.item ---">
+        --- endloop ---
+    </head>
+
+    <body>
+        {{ content_placeholder }}
+    </body>
+</html>
