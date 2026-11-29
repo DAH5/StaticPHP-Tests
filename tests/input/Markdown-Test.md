@@ -66,3 +66,5 @@ jumped over the lazy dog.
 ### Tricky Duplicate Heading 1
 ### Tricky Duplicate Heading
 ### Tricky Duplicate Heading 1
+
+--- if( name ) ------ metadata.name ------ endif ---
