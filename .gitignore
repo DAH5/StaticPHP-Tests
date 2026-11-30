@@ -2,3 +2,5 @@
 output
 # Ignore StaticPHP File
 StaticPHP.php
+# Ignore log fine
+log.txt
