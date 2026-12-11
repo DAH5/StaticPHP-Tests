@@ -1,0 +1,35 @@
+---
+name: Loop Functional Block File Extensions Test
+---
+
+<h2>--- metadata.name ---</h2>
+
+<h3>.html Test</h3>
+--- loop( dir = "tests/input/loop", file-extensions = ".html" ) ---
+<p>--- loop.uri ---</p>
+--- endloop ---
+
+<h3>.htm Test</h3>
+--- loop( dir = "tests/input/loop", file-extensions = ".htm" ) ---
+<p>--- loop.uri ---</p>
+--- endloop ---
+
+<h3>.md Test</h3>
+--- loop( dir = "tests/input/loop", file-extensions = ".md" ) ---
+<p>--- loop.uri ---</p>
+--- endloop ---
+
+<h3>.png Test</h3>
+--- loop( dir = "tests/input/loop", file-extensions = ".png" ) ---
+<p>--- loop.uri ---</p>
+--- endloop ---
+
+<h3>.htm and .html Test</h3>
+--- loop( dir = "tests/input/loop", file-extensions = ".htm|.html", file-extensions-split = "|" ) ---
+<p>--- loop.uri ---</p>
+--- endloop ---
+
+<h3>* Test</h3>
+--- loop( dir = "tests/input/loop", file-extensions = "*" ) ---
+<p>--- loop.uri ---</p>
+--- endloop ---
