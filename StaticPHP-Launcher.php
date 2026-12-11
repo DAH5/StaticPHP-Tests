@@ -236,7 +236,7 @@ $configurable_options[ 'test_mode_results_file_path' ] = __DIR__ . DIRECTORY_SEP
 
 	Defaults to an empty array.
 */
-$configurable_options[ 'apply_build_id_to_file_extensions' ] = array( ".css", ".js" );
+$configurable_options[ 'apply_build_id_to_file_extensions' ] = array( ".css", ".js", ".png" );
 
 
 /*
